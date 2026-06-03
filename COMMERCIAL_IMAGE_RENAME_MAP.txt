@@ -1,0 +1,15 @@
+Commercial page image rename map:
+
+473363276_929626402488500_5485430636601231976_n.jpg -> assets/images/commercial/kinder-joy-brand-activation-photography-chicago.jpg
+Screen Shot 2023-07-27 at 10.00.08 AM.png -> assets/images/commercial/mcafe-commercial-brand-campaign-photography-chicago.jpg
+Screen Shot 2023-07-27 at 10.00.01 AM.png -> assets/images/commercial/mcafe-experiential-marketing-photography-chicago.jpg
+Screen Shot 2023-07-27 at 9.48.33 AM.png -> assets/images/commercial/mcafe-social-pr-event-photography-chicago.jpg
+DSC09982.jpg -> assets/images/commercial/puffs-brand-activation-event-photography-chicago.jpg
+DSC04308_Original.jpg -> assets/images/commercial/hospitality-commercial-portrait-photography-wine-service.jpg
+DSC00692.jpg -> assets/images/commercial/artisan-maker-brand-photography-chicago-workshop.jpg
+DSC00692 (1).jpg -> assets/images/commercial/corporate-storytelling-photography-craftsperson-chicago.jpg
+DSC00723.jpg -> assets/images/commercial/skilled-trades-commercial-photography-chicago-workshop.jpg
+DSC00684.jpg -> assets/images/commercial/industrial-manufacturing-portrait-photography-chicago.jpg
+Screen Shot 2023-07-27 at 9.57.49 AM.png -> assets/images/commercial/construction-commercial-photography-chicago-utility-crew.jpg
+
+Contact: (773) 245-6956, info@dhpixels.com

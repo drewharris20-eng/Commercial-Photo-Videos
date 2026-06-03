@@ -1,0 +1,12 @@
+Environmental page image rename map:
+
+DSC06331.jpg -> assets/images/environmental/chicago-restaurant-interior-environmental-photography.jpg
+DSC06496 (1).jpg -> assets/images/environmental/hospitality-event-environmental-portrait-photography-chicago.jpg
+DSC06501.jpg -> assets/images/environmental/chef-bakery-process-environmental-photography-chicago.jpg
+DSC06670.jpg -> assets/images/environmental/chef-hospitality-brand-storytelling-photography-chicago.jpg
+DSC06690 (1).jpg -> assets/images/environmental/restaurant-event-environmental-photography-chicago.jpg
+DSC06718.jpg -> assets/images/environmental/wood-fired-pizza-chef-environmental-photography-chicago.jpg
+DSC06756.jpg -> assets/images/environmental/restaurant-team-environmental-brand-photography-chicago.jpg
+DSC06802.jpg -> assets/images/environmental/hospitality-staff-environmental-portrait-chicago.jpg
+
+Contact: (773) 245-6956, info@dhpixels.com

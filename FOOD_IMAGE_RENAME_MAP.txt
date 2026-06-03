@@ -1,0 +1,11 @@
+Oberweis collage added:
+2BCA2CB0-F1BB-44D9-8E7E-D12EB0299A5F_L0_001-12_19_2023, 1_04_04 AM.jpg -> assets/images/food/chicago-packaged-food-product-photography-oberweis-dairy.jpg
+
+Removed from food portfolio display:
+- chicago-restaurant-food-photography-table-spread.jpg
+- chicago-commercial-food-photography-studio-setup-banner.jpg
+
+Label updated:
+- italian-catering-food-photography-chicago.jpg now displays as Prepared Meals & Family Style Catering
+
+Contact updated to (773) 245-6956 and info@dhpixels.com.

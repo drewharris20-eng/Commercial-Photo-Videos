@@ -1,0 +1,25 @@
+Product page image rename map:
+
+DSC01118.jpg -> assets/images/product/chicago-product-photography-studio-setup-banner.jpg
+day 10261 1.jpg -> assets/images/product/industrial-machined-parts-product-photography-chicago.jpg
+day 12669.jpg -> assets/images/product/precision-metal-parts-product-photography-chicago.jpg
+day 1267333.jpg -> assets/images/product/cnc-metal-component-product-photography-chicago.jpg
+deconstructed bottle (1).jpg -> assets/images/product/water-bottle-product-photography-white-background-chicago.jpg
+Family 26oz bottles curve open 5.jpg -> assets/images/product/consumer-water-bottle-product-photography-chicago.jpg
+Filter box .jpg -> assets/images/product/packaging-product-photography-filter-replacements.jpg
+Machine multiple parts (1).jpg -> assets/images/product/manufacturing-parts-white-background-product-photography.jpg
+Sleek family photo.jpg -> assets/images/product/colorful-bottle-product-family-photography-chicago.jpg
+80351026_2697743413616937_986411562480697344_n.jpg -> assets/images/product/industrial-equipment-product-photography-white-background-chicago.jpg
+469652705_18325445641085542_616751340284343198_n.jpg -> assets/images/product/commercial-tool-detail-product-photography-leatherman.jpg
+54437490_2182451921812758_9045200661519532032_n.jpg -> assets/images/product/manufacturing-product-photography-cnc-process-chicago.jpg
+80486398_2697743466950265_196239606964813824_n.jpg -> assets/images/product/industrial-product-photography-equipment-feature-collage.jpg
+472416466_9098984853492729_884994118148541553_n.jpg -> assets/images/product/lifestyle-product-photography-electric-scooter-chicago.jpg
+472320312_9098984716826076_843578950545346477_n.jpg -> assets/images/product/electric-scooter-detail-product-photography-chicago.jpg
+452017424_18308182336085542_6951053358527164684_n.jpg -> assets/images/product/portable-power-station-product-photography-jackery.jpg
+471709193_9098984790159402_1180128847771804435_n.jpg -> assets/images/product/electric-scooter-lifestyle-product-photography-chicago.jpg
+32158534_1746984905359464_7953268040408236032_n.jpg -> assets/images/product/commercial-product-photography-sample-grid-chicago.jpg
+51760950_2124009364323681_820789643497701376_n.jpg -> assets/images/product/product-photography-studio-setup-andrew-harris-chicago.jpg
+472559546_9098984930159388_661971455797440964_n.jpg -> assets/images/product/electric-scooter-handlebar-product-detail-photography.jpg
+
+Dedicated white background section uses only 3 examples.
+Contact updated to (773) 245-6956 and info@dhpixels.com.
