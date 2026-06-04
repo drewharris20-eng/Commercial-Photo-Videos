@@ -1,0 +1,4 @@
+# Static site: HTML/CSS/JS served directly from the repository root.
+# No build step is required, so the publish directory is the project root.
+[build]
+  publish = "."
